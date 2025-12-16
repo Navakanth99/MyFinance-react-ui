@@ -19,24 +19,37 @@ MyFinance is a responsive, full-stack personal finance tracking application desi
 6. Secure authentication using email and password
 
 
-# Authentication
-- Requires API key (stored in localStorage for demo purposes)
-- User enters Hugging Face API key (one-time setup)
-- We can directly put API key on client side but which is not a good practice.
-  So when User open this site, he has to enter API Key (Hugging Face API).
-  Then it takes to main application, This is one kind of login Page.
-# How to Run
- Prerequisites
- - Node.js
- - npm
- - Hugging Face API Key
-# Clone the Project
-https://github.com/Navakanth99/WeatherAssistant.git
+# Application Flow
+1. User lands on the Login page
+2. New users register via Signup
+3. Activation email is sent to the registered email
+4. User must activate the account to log in
+5. After login, user is redirected to the Dashboard
+6. New users are prompted to add categories
+7. Income and expense entries are added using categories
+8. Charts, reports, and filters update dynamically
+9. Charts, reports, and filters update dynamically
+
+# Reports & Email Automation
+- Export income and expense reports as Excel
+- Download reports directly from the UI
+- Daily reminder email at 10 PM to add transactions
+- Account activation and report emails powered by Brevo
+
+# Deployment
+- Backend containerized using Docker
+- Backend deployed on Render
+- Frontend deployed on Netlify
+
+# Highlights
+- 📱 Works perfectly on mobile, tablet, and desktop
+- 🔐 Secure authentication with email activation
+- 📊 Visual insights with charts
+- 📧 Automated emails & reports
+- 🧩 Real-world full-stack architecture
+
+
 # Screen Shots
 
 - [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
 - [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
