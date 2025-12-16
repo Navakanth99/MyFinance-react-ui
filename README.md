@@ -1,8 +1,18 @@
-# React + Vite
+# MyFinance – Personal Finance Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+MyFinance is a responsive, full-stack personal finance tracking application designed to work seamlessly across desktop, tablet, and mobile devices. It helps users manage income and expenses efficiently with secure authentication, visual insights, automated emails, and advanced filtering options.
 
-Currently, two official plugins are available:
+# Tech Stack
+Frontend
+.React
+.Tailwind CSS
+.Recharts
+.Lucide React Icons
+Backend
+Spring Boot
+.Spring Security
+.RESTful APIs
+.Scheduled Jobs (for reminders)
 
 - [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
 - [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
